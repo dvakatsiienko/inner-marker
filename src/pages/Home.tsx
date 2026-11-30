@@ -44,6 +44,6 @@ const wired = [
   { name: 'react router', note: 'routes declared in src/main.tsx' },
   { name: 'tailwind', note: 'theme tokens in src/theme/tailwind.css' },
   { name: 'shadcn', note: 'components land in src/components/ui' },
-  { name: 'biome', note: 'pnpm check lints and formats' },
-  { name: 'typescript', note: 'pnpm typecheck runs tsc' },
+  { name: 'biome', note: 'bun check lints and formats' },
+  { name: 'typescript', note: 'bun typecheck runs tsc' },
 ];

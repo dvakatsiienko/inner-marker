@@ -1,0 +1,15 @@
+telemetry = false
+
+[install]
+exact = true
+linker = "isolated"
+auto = "disable"
+minimumReleaseAge = "3d"
+# dima's own package: its release is ours, so it never waits
+minimumReleaseAgeExcludes = ["biome-config-polished"]
+
+[run]
+shell = "system"
+# node stays the runtime for vite and tsc
+bun = false
+silent = true
