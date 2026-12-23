@@ -1,6 +1,6 @@
 /* Core */
 import { StrictMode } from 'react';
-import { RouterProvider, createBrowserRouter } from 'react-router';
+import { createBrowserRouter, RouterProvider } from 'react-router';
 import { createRoot } from 'react-dom/client';
 
 /* Components */
@@ -10,6 +10,7 @@ import { Lab } from './pages/Lab';
 
 /* Instruments */
 import '@fontsource-variable/inter';
+
 import './theme/tailwind.css';
 
 const router = createBrowserRouter([
@@ -19,12 +20,12 @@ const router = createBrowserRouter([
       { element: <Lab />, path: 'lab' },
     ],
     element: <App />,
-    path: '/',
+    path:    '/',
   },
 ]);
 
 createRoot(document.getElementById('root') as HTMLElement).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <RouterProvider router = { router } />
   </StrictMode>,
 );

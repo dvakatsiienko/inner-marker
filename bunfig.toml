@@ -6,7 +6,7 @@ linker = "isolated"
 auto = "disable"
 minimumReleaseAge = "3d"
 # dima's own package: its release is ours, so it never waits
-minimumReleaseAgeExcludes = ["biome-config-polished"]
+minimumReleaseAgeExcludes = ["oxc-config-polished"]
 
 [run]
 shell = "system"

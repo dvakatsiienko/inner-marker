@@ -11,8 +11,8 @@ experiment can be dropped in and thrown away. no product, no backend, no users.
   (`compiler: true` in `vite.config.ts`)
 - **react 19**, **react router 8** — a data router, declared in `src/main.tsx`
 - **tailwind 4** through `@tailwindcss/vite`; the theme lives in `src/theme/tailwind.css`
-- **typescript 7** and **biome 2** — biome owns lint and format, `tsc --noEmit` is the
-  type gate
+- **typescript 7** and **oxc** — `oxlint` lints, `oxc-polish` formats, `tsc --noEmit` is
+  the type gate
 
 exact versions and scripts live in `package.json`. read them there instead of trusting
 a copy.

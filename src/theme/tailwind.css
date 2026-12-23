@@ -1,5 +1,5 @@
-@import "tailwindcss";
-@import "tw-animate-css";
+@import 'tailwindcss';
+@import 'tw-animate-css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -56,9 +56,9 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
-  --font-sans: "Inter Variable", sans-serif;
+  --font-sans: 'Inter Variable', sans-serif;
   --font-mono: Space Mono, monospace;
-  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
   --radius: 0.25rem;
   --tracking-tighter: calc(var(--tracking-normal) - 0.05em);
   --tracking-tight: calc(var(--tracking-normal) - 0.025em);
@@ -119,8 +119,8 @@
   --sidebar-border: oklch(0.865 0.017 118);
   --sidebar-ring: oklch(0.5 0.165 300);
   --destructive-foreground: oklch(0.99 0.004 300);
-  --font-sans: "Inter Variable", sans-serif;
-  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: 'Inter Variable', sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
   --font-mono: Space Mono, monospace;
   --shadow-color: hsl(100 22% 18%);
   --shadow-opacity: 0.1;
@@ -185,8 +185,8 @@
   --sidebar-ring: oklch(0.755 0.12 300);
   --destructive-foreground: oklch(0.203 0.027 118);
   --radius: 0.25rem;
-  --font-sans: "Inter Variable", sans-serif;
-  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: 'Inter Variable', sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
   --font-mono: Space Mono, monospace;
   --shadow-color: hsl(75 48% 3%);
   --shadow-opacity: 0.45;
